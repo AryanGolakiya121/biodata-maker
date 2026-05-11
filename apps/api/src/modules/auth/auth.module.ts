@@ -4,16 +4,19 @@ import { AuthService } from './auth.service';
 import { User, UserSchema } from '../../schemas/user.schema';
 import { Session, SessionSchema } from '../../schemas/session.schema';
 import { JwtModule } from '@nestjs/jwt';
+import { JwtStrategy } from './strategies/jwt.strategy';
+import { PassportModule } from '@nestjs/passport';
 
 @Module({
   imports: [
+    PassportModule,
     MongooseModule.forFeature([
       { name: User.name, schema: UserSchema },
       { name: Session.name, schema: SessionSchema },
     ]),
     JwtModule.register({}),
   ],
-  providers: [AuthService],
+  providers: [AuthService, JwtStrategy],
   exports: [AuthService],
 })
 export class AuthModule {}

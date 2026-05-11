@@ -1,6 +1,7 @@
 import { Module } from '@nestjs/common';
 import { MongooseModule } from '@nestjs/mongoose';
 import { AdminService } from './admin.service';
+import { AdminController } from './admin.controller';
 import { User, UserSchema } from '../../schemas/user.schema';
 import { Biodata, BiodataSchema } from '../../schemas/biodata.schema';
 
@@ -11,6 +12,7 @@ import { Biodata, BiodataSchema } from '../../schemas/biodata.schema';
       { name: Biodata.name, schema: BiodataSchema },
     ]),
   ],
+  controllers: [AdminController],
   providers: [AdminService],
   exports: [AdminService],
 })
