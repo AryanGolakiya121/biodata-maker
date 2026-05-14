@@ -8,6 +8,7 @@ import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { AuthModule } from './modules/auth/auth.module';
 import { BiodataModule } from './modules/biodata/biodata.module';
+import { TemplateModule } from './modules/templates/template.module';
 import { PdfModule } from './modules/pdf/pdf.module';
 import { AdminModule } from './modules/admin/admin.module';
 import { PaymentModule } from './modules/payments/payment.module';
@@ -50,6 +51,7 @@ import { AiModule } from './modules/ai/ai.module';
     }),
     AuthModule,
     BiodataModule,
+    TemplateModule,
     PdfModule,
     AdminModule,
     PaymentModule,

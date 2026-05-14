@@ -7,7 +7,7 @@ export const Preview = () => {
   const { data } = useBuilderStore();
 
   return (
-    <div className="max-w-[800px] mx-auto bg-white shadow-2xl min-h-[1122px] p-12 flex flex-col items-center">
+    <div id="biodata-preview" className="max-w-[800px] mx-auto bg-white shadow-2xl min-h-[1122px] p-12 flex flex-col items-center">
       <h1 className="text-4xl font-serif text-primary border-b-2 border-primary pb-2 mb-8 w-full text-center">
         BIODATA
       </h1>
